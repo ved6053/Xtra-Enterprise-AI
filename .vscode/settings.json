@@ -1,0 +1,25 @@
+{
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "dpg-dcaomuavcj2c73ams5i0-a.ohio-postgres.render.com",
+            "port": 5432,
+            "sshOptions": {
+                "port": 22,
+                "host": "dpg-dcaomuavcj2c73ams5i0-a.ohio-postgres.render.com",
+                "username": "admin",
+                "password": "U0KUAZq1Mf3gjlHYLHxDBbVxDfvDo0NI"
+            },
+            "driver": "PostgreSQL",
+            "name": "EXTRA_ENTERPRISE",
+            "database": "enterprise_ai_g6u6",
+            "username": "admin"
+        }
+    ]
+}
